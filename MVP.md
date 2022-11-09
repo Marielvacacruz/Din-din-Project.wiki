@@ -1,4 +1,4 @@
-# MVP FEATURES
+# MVP FEATURES LIST
 
 ## Feature 1: Reservations (Full CRUD)
 
@@ -34,3 +34,6 @@ USER CAN:
 - READ (view all payment methods)
 - UPDATE credit card information
 - DELETE payment method
+
+BONUS:
+- Search Bar
