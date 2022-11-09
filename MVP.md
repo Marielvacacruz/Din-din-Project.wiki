@@ -35,5 +35,5 @@ USER CAN:
 - UPDATE credit card information
 - DELETE payment method
 
-BONUS:
+## BONUS Feature:
 - Search Bar
