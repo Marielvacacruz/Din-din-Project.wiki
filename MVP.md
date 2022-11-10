@@ -37,3 +37,4 @@ USER CAN:
 
 ## BONUS Feature:
 - Search Bar
+- Email or text confirmation 
