@@ -75,7 +75,7 @@ As a _**logged-in user**_ I want to be able to write a review and rate a restaur
 
 **Acceptance Criteria**
 
-When I navigate to my _reservations page_ I should see an option to review/rate the restaurants that I have previously been to (past reservations). Upon clicking the **_'leave a review' button_** a _modal with the rating scale and a text review area_ should show up. I'd like to be able to _rate the restaurant based on Food, Service and Ambience_. A submit review button should be available on this modal and when clicked I'd like confirmation that my review has been submitted/posted and modal should close.
+When I navigate to my _reservations page_ I should see an option to review/rate the restaurants that I have previously been to (past reservations). Upon clicking the **_'leave a review' button_** a _modal with the rating scale and a text review area_ should show up. I'd like to be able to be able to give the restaurant an overall _star-rating_. A submit review button should be available on this modal and when clicked I'd like confirmation that my review has been submitted/posted and modal should close.
 
 
 ### View/Edit and Delete a Review 
