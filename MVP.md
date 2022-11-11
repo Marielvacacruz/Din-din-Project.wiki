@@ -35,5 +35,5 @@ USER CAN:
 - DELETE payment method
 
 ## BONUS Features:
-- Search Bar
+- Explore by City
 - Email or text confirmation 
