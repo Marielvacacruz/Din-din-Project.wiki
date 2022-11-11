@@ -18,7 +18,7 @@ USER CAN:
 - UPDATE their reviews
 - DELETE a review
 
-## Feature 3: Favorite List
+## Feature 3: Favorite List (CRD)
 
 USER CAN:
 
@@ -26,15 +26,14 @@ USER CAN:
 - READ (View a list of their favorites)
 - DELETE (remove a restaurant from their favorites)
 
-## Feature 4: Payments (Full CRUD)
+## Feature 4: Payments (CRD)
 
 USER CAN:
 
 - CREATE a payment method (add credit card to file)
 - READ (view all payment methods)
-- UPDATE credit card information
 - DELETE payment method
 
-## BONUS Feature:
+## BONUS Features:
 - Search Bar
 - Email or text confirmation 
