@@ -65,3 +65,73 @@ As a _**logged-in user**_ I want to be able to cancel a reservation if anything 
 **Acceptance Criteria**
 
 When I initially create the reservation, the confirmation modal should have the option to cancel the reservation. I should also be able to cancel from my _reservations page_ . Upon canceling, the reservation should be cleared from my reservations page
+
+***
+
+# Reviews/Ratings
+
+### Create a Review and Rate a Restaurant  
+As a _**logged-in user**_ I want to be able to write a review and rate a restaurant to help inform the restaurant of guest experience and inform other users who may want to know more details of the dining experience.  
+
+**Acceptance Criteria**
+
+When I navigate to my _reservations page_ I should see an option to review/rate the restaurants that I have previously been to (past reservations). Upon clicking the **_'leave a review' button_** a _modal with the rating scale and a text review area_ should show up. I'd like to be able to _rate the restaurant based on Food, Service and Ambience_. A submit review button should be available on this modal and when clicked I'd like confirmation that my review has been submitted/posted and modal should close.
+
+
+### View/Edit and Delete a Review 
+As a _**logged-in user**_ I want to have easy access to reviews I have posted via my user profile in order to edit or delete them.  
+
+**Acceptance Criteria**
+
+When I navigate to my user profile I should see a nav link to my _reviews page_. Every review I have posted should be listed with options to edit or delete my review. The edit option will open up the same modal as before but prefilled with my current review and will allow me to make edits. The delete button should confirm that my review has been deleted and should no longer be listed under my reviews. 
+
+
+### See Reviews and Ratings on Restaurant details page
+As a _**website user**_ I want to be able to read reviews and see the ratings of a restaurant to help inform my choice when deciding if I want to dine there.
+
+**Acceptance Criteria**
+
+When I visit the site I would like to see an overall star rating of each restaurant. When I click on a restaurant and am navigated to the restaurants information page I would to be able to read reviews other users have left. 
+***
+
+
+# Favorites
+
+### Favorite/Like a Restaurant  
+As a _**logged-in user**_ I want to be able to save a restaurant to my favorites list as a way to organize places I enjoy visiting and to have easy access to their information. 
+
+**Acceptance Criteria**
+
+When I am on the restaurants detail page I would like to see a 'save' type button with a symbol to indicate that I can add this to my favorites list. Upon clicking the button the color of the symbol should change to indicate the restaurant has been saved.
+
+if I am NOT logged-in I should be redirected to a login page or a login modal
+
+### View my Favorites 
+As a _**logged-in user**_ I want to be able to view all of my favorites in one place
+**Acceptance Criteria**
+
+When I navigate to my user profile I want to see a link to my  _favorites page_ and upon clicking I should see a list of all the restaurants I have saved. 
+
+### Remove Restaurant from Favorites
+As a _**logged-in user**_ I want to be able to remove a restaurant from my favorites in case I change my mind. 
+
+**Acceptance Criteria**
+
+When I navigate to my _favorites page_  or am on the restaurant details page I should be able to click the 'save' button again and once again the color will change to indicate the restaurant is no longer in my favorites. It should no longer show up under my favorites tab. 
+***
+
+# Payment Methods
+
+### Add a Payment Method to User Profile 
+As a **_logged_in user_** I want to be able to store a credit card on file that can be used by the restaurant to pay for my dining experience or for any 'no show' fees that the reservation may have. 
+
+**Acceptance Criteria**
+
+When I navigate to my user profile I should see a '_Payment Method tab'_ that will have an _'add credit card' button_. When clicked, a modal should pop up with form fields for my credit card information (card number, expiration date, cvv), a 'I am not a robot' verification and a 'save credit card' button. Upon clicking the save button my credit card details should be saved and hashed to keep my information secure.
+
+### View and Delete Payment Method 
+As a _**logged-in user**_ I want to be able to easily view all of my payment methods in order to delete if I choose to no longer use a particular credit card.
+
+**Acceptance Criteria**
+
+When I navigate to my user profile and click the payment method tab, all of my payments should be listed with only the last 4 digits of the credit card visible, and a _'remove payment'_ button. Upon clicking 'remove' the credit card should no longer appear on my payment methods tab. 
