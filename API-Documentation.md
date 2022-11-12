@@ -505,7 +505,7 @@ Creates and returns a new reservation
     }
     ```
 
-# Edit a Reservation
+## Edit a Reservation
 Edit's a reservation and returns edited reservation
 
 * Require Authorization: true
@@ -560,7 +560,7 @@ Edit's a reservation and returns edited reservation
     }
     ```
 
-# Delete a Reservation
+## Delete a Reservation
 Deletes a reservation by id
 
 * Require Authorization: true
