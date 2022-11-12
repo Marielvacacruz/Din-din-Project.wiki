@@ -417,7 +417,7 @@ Returns all reservations created by User
 
 * Request
   * Method: GET
-  * URL: api/restaurants/user
+  * URL: api/reservations/user
   * Body: none
 
 * Successful Response
