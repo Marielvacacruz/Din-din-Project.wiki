@@ -238,3 +238,170 @@ Successfully logs out a user
       "message": "Successfully logged out",
     }
     ```
+
+# Restaurants
+
+## GET all Restaurants
+
+Returns all restaurants 
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: api/restaurants
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "restaurants": [
+        {
+          "id": 1,
+          "name": "Besame",
+          "url_slug": "besame-new-orleans",
+          "type": "Latin American",
+          "location_id": "1",
+          "rating": 4.9,
+          "price_range": "$$",
+          "about": "Besame serves up tapas from all of latin america",
+          "phone_num": "123-456-7891",
+          "website_url": "https://besame-nola.com/",
+          "address_line": "",
+          "city": "New Orleans",
+          "state": "LA",
+          "timezone": "",
+          "preview_img_url": "",
+        },
+        {
+          "id": 2,
+          "name": "Toup's",
+          "url_slug": "toups-new-orleans",
+          "type": "Cajun",
+          "location_id": "1",
+          "rating": 4.9,
+          "price_range": "$$$",
+          "about": "Toup's bring traditional Cajun cuisine to New Orleans",
+          "phone_num": "123-456-7891",
+          "website_url": "https://toups.com/",
+          "address_line": "",
+          "city": "New Orleans",
+          "state": "LA",
+          "timezone": "",
+          "preview_img_url": "",
+        },
+      ],
+    }
+    ```
+
+
+## GET Single Restaurant by url slug
+
+Returns details for a single restaurant specified by url_slug
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: api/restaurants/:url_slug
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "id": 1,
+          "name": "Besame",
+          "url_slug": "besame-new-orleans",
+          "type": "Latin American",
+          "location_id": "1",
+          "rating": 4.9,
+          "price_range": "$$",
+          "about": "Besame serves up tapas from all of latin america",
+          "phone_num": "123-456-7891",
+          "website_url": "https://besame-nola.com/",
+          "address_line": "",
+          "city": "New Orleans",
+          "state": "LA",
+          "timezone": "",
+          "preview_img_url": "",
+          "images": ["/images/1234abc.png", "/images/abc7896.png"]
+        },
+    ```
+
+* Error Response: Could not find restaurant with specified url slug
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+  ```json
+    {
+      "message": "Restaurant could not be found",
+      "status_code": 404
+    }
+    ```
+
+## GET all Restaurants by LOCATION ID
+
+Returns all restaurants specified by location id
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: api/restaurants?location_id=int
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "restaurants": [
+        {
+          "id": 1,
+          "name": "Besame",
+          "url_slug": "besame-new-orleans",
+          "type": "Latin American",
+          "location_id": "1",
+          "rating": 4.9,
+          "price_range": "$$",
+          "about": "Besame serves up tapas from all of latin america",
+          "phone_num": "123-456-7891",
+          "website_url": "https://besame-nola.com/",
+          "address_line": "",
+          "city": "New Orleans",
+          "state": "LA",
+          "timezone": "",
+          "preview_img_url": "",
+        },
+        {
+          "id": 2,
+          "name": "Toup's",
+          "url_slug": "toups-new-orleans",
+          "type": "Cajun",
+          "location_id": "1",
+          "rating": 4.9,
+          "price_range": "$$$",
+          "about": "Toup's bring traditional Cajun cuisine to New Orleans",
+          "phone_num": "123-456-7891",
+          "website_url": "https://toups.com/",
+          "address_line": "",
+          "city": "New Orleans",
+          "state": "LA",
+          "timezone": "",
+          "preview_img_url": "",
+        },
+      ],
+    }
+    ```
