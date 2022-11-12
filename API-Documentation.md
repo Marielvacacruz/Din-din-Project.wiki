@@ -349,7 +349,7 @@ Returns details for a single restaurant specified by url_slug
     }
     ```
 
-## GET all Restaurants by LOCATION ID
+## Get all Restaurants by LOCATION ID
 
 Returns all restaurants specified by location id
 
@@ -408,7 +408,7 @@ Returns all restaurants specified by location id
 
 # Reservations
 
-## GET User's Reservations
+## Get User's Reservations
 
 Returns all reservations created by User
 
@@ -449,7 +449,7 @@ Returns all reservations created by User
     }
     ```
 
-## POST a Reservation
+## Post a Reservation
 
 Creates and returns a new reservation
 
@@ -596,7 +596,7 @@ Deletes a reservation by id
     ```
 # Reviews + Ratings
 
-## GET User's Reviews and Ratings
+## Get User's Reviews and Ratings
 
 Returns User's Reviews + Ratings
 
@@ -646,7 +646,7 @@ Returns User's Reviews + Ratings
     ```
 
 
-## GET Restaurant's Reviews and Ratings
+## Get Restaurant's Reviews and Ratings
 
 Returns Reviews + Ratings of a Restaurant by id
 
@@ -693,7 +693,7 @@ Returns Reviews + Ratings of a Restaurant by id
     }
     ```
 
-## POST a new Review and Rating
+## Post a new Review and Rating
 
 Creates and returns a new review and rating
 
@@ -747,7 +747,7 @@ Creates and returns a new review and rating
     }
    ```
 
-# Edit a Review and Rating
+## Edit a Review and Rating
 Edit's an R and R and returns edited R and R
 
 * Require Authorization: true
@@ -781,7 +781,7 @@ Edit's an R and R and returns edited R and R
         }
        ```
 
-# Delete a Review and Rating
+## Delete a Review and Rating
 Deletes an R and R by id
 
 * Require Authorization: true
