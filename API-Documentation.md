@@ -405,3 +405,192 @@ Returns all restaurants specified by location id
       ],
     }
     ```
+
+# Reservations
+
+## GET User's Reservations
+
+Returns all reservations created by User
+
+* Require Authentication: true
+* Require Authorization: true
+
+* Request
+  * Method: GET
+  * URL: api/restaurants/user
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "reservations": [
+        {
+          "id": 1,
+          "restaurant_id": 1,
+          "user_id": 2,
+          "timeslot": "14:30:00",
+          "day": "2022-11-13",
+          "guest_count": "3",
+        },
+        {
+          "id": 2,
+          "restaurant_id": 2,
+          "user_id": 2,
+          "timeslot": "14:30:00",
+          "day": "2022-11-20",
+          "guest_count": "2",
+        },
+      ],
+    }
+    ```
+
+## POST a Reservation
+
+Creates and returns a new reservation
+
+* Require Authorization: true
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: api/reservations
+  * Body:
+  
+    ```json      
+        {
+          "restaurant_id": 1,
+          "user_id": 2,
+          "timeslot": "14:30:00",
+          "day": "2022-11-13",
+          "guest_count": "3",
+        }
+       ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "id": 1,
+          "restaurant_id": 1,
+          "user_id": 2,
+          "timeslot": "14:30:00",
+          "day": "2022-11-13",
+          "guest_count": "3",
+        }
+       ```
+
+* Error Response: Body Validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "status_code": 400,
+      "errors": {
+        "guest_count": "There must be at least 1 guest",
+        "day": "Date must be in the future",
+        "timeslot":  "Time must be in the future"
+      }
+    }
+    ```
+
+# Edit a Reservation
+Edit's a reservation and returns edited reservation
+
+* Require Authorization: true
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: api/reservations/:reservationId
+  * Body:
+  
+    ```json      
+        {
+          "restaurant_id": 1,
+          "user_id": 2,
+          "timeslot": "14:30:00",
+          "day": "2022-11-13",
+          "guest_count": "3",
+        }
+       ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "id": 1,
+          "restaurant_id": 1,
+          "user_id": 2,
+          "timeslot": "14:30:00",
+          "day": "2022-11-13",
+          "guest_count": "3",
+        }
+       ```
+
+* Error Response: Body Validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+    ```json
+    {
+      "message": "Validation Error",
+      "status_code": 400,
+      "errors": {
+        "guest_count": "There must be at least 1 guest",
+        "day": "Date must be in the future",
+        "timeslot":  "Time must be in the future"
+      }
+    }
+    ```
+
+# Delete a Reservation
+Deletes a reservation by id
+
+* Require Authorization: true
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: api/reservations/:reservationId
+  * Body:  none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "message": "Successfully deleted reservation",
+          "status_code": 200
+        }
+       ```
+* Error Response: Reservation id does not exist
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+  ```json
+    {
+      "message": "Reservation id does not exist",
+      "status_code": 404,
+    }
+    ```
