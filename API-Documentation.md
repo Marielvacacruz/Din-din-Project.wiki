@@ -594,3 +594,223 @@ Deletes a reservation by id
       "status_code": 404,
     }
     ```
+# Reviews + Ratings
+
+## GET User's Reviews and Ratings
+
+Returns User's Reviews + Ratings
+
+* Require Authentication: true
+* Require Authorization: true
+
+* Request
+  * Method: GET
+  * URL: api/reviews/:userId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "reviews": [
+        {
+          "id": 1,
+          "user_id": 2,
+          "restaurant": {
+            "id": 1,
+            "name": "Besame",
+            "url_slug": "",
+            "type": "Latin American",
+          },
+          "star_rating": 5,
+          "review": "Had a wonderful time!",
+        },
+        {
+          "id": 2,
+          "user_id": 2,
+           "restaurant": {
+            "id": 1,
+            "name": "Le Chat Noir",
+            "url_slug": "",
+            "type": "New American",
+          },
+          "star_rating": 5,
+          "review": "Food was yummy!",
+        },
+      ],
+    }
+    ```
+
+
+## GET Restaurant's Reviews and Ratings
+
+Returns Reviews + Ratings of a Restaurant by id
+
+* Require Authentication: true
+* Require Authorization: false
+
+* Request
+  * Method: GET
+  * URL: api/reviews/:restaurantId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "reviews": [
+        {
+          "id": 1,
+          "user": {
+            "id": 1,
+            "first_name": "Jane",
+            "last_name": "Smith",
+          },
+          "restaurant_id":  1,
+          "star_rating": 5,
+          "review": "Had a wonderful time!",
+        },
+        {
+          "id": 1,
+          "user": {
+            "id": 2,
+            "first_name": "John",
+            "last_name": "Demo",
+          },
+          "restaurant_id":  1,
+          "star_rating": 5,
+          "review": "Had a wonderful time!",
+        },
+      ],
+    }
+    ```
+
+## POST a new Review and Rating
+
+Creates and returns a new review and rating
+
+* Require Authorization: true
+* Require Authentication: true
+* Request
+  * Method: `POST`
+  * URL: `api/reviews`
+  * Headers: application/json
+
+  * Body:
+    ```json      
+        {
+          "restaurant_id": 1,
+          "star_rating": 4,
+          "review": "Delightful!",
+        }
+       ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "id": 1,
+          "restaurant_id": 1,
+          "user_id": 2,
+          "star_rating": 4,
+          "review": "Delightful!",
+        }
+       ```
+
+* Error Response: Body Validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+  ```json
+    {
+      "message": "Validation Error",
+      "status_code": 400,
+      "errors": {
+        "restaurant_id": "Restaurant does not exist",
+        "star_rating": "A star rating is required",
+        "review":  "Review text is required"
+      }
+    }
+   ```
+
+# Edit a Review and Rating
+Edit's an R and R and returns edited R and R
+
+* Require Authorization: true
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * URL: api/reviews/:reviewId
+  * Body:
+  
+    ```json      
+        {
+          "restaurant_id": 1,
+          "star_rating": 4,
+          "review": "Delightful!",
+        }
+       ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "id": 1,
+          "restaurant_id": 1,
+          "user_id": 2,
+          "star_rating": 5,
+          "review": "Food and service were delightful!",
+        }
+       ```
+
+# Delete a Review and Rating
+Deletes an R and R by id
+
+* Require Authorization: true
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: api/reviews/:reviewId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json      
+        {
+          "message": "Successfully deleted review",
+          "status_code": 200
+        }
+       ```
+* Error Response: Review does not exist
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+  ```json
+    {
+      "message": "Review could not be found",
+      "status_code": 404,
+    }
+    ```
