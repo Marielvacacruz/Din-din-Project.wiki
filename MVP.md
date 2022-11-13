@@ -31,7 +31,7 @@ USER CAN:
 USER CAN:
 
 - CREATE a demo restaurant (no reservations allowed)
-- Read (GET) a list of restaurants and a restaurant details by id
+- READ (GET) a list of restaurants and a restaurant details by id
 - DELETE demo restaurant
 
 ## BONUS Features:
