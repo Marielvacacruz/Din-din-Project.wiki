@@ -814,3 +814,118 @@ Deletes an R and R by id
       "status_code": 404,
     }
     ```
+
+# Favorites
+
+## Get User's Favorite Restaurants
+
+Returns a list of User's favorite restaurants 
+
+* Require Authentication: true
+* Require Authorization: true
+
+* Request
+  * Method: GET
+  * URL: /api/favorites
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "restaurants": [
+        {
+          "id": 1,
+          "name": "Besame",
+          "url_slug": "",
+          "type": "Latin American",
+          "rating": 4.5,
+          "price_range": "$$",
+          "preview_image_url": "image.jpg"
+        },
+        {
+          "id": 2,
+          "name": "Cure",
+          "url_slug": "",
+          "type": "Craft Cocktails",
+          "rating": 4.5,
+          "price_range": "$$$",
+          "preview_image_url": "image.jpg"
+        },
+      ],
+    }
+  ```
+
+
+## Favorite a Restaurant 
+
+User can favorite a restaurant and it will be added to their favorite list
+
+* Require Authorization: true
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: api/favorites/:userId
+  * Headers: application/json
+
+  * Body:
+  
+    ```json      
+        {
+          "restaurant_id": 1,
+        }
+      ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "id": 1,
+          "restaurant_id": 1,
+          "user_id": 2,
+        }
+      ```
+
+
+# Remove (DELETE/PUT) restaurant from Favorites 
+Removes a restaurant from a User's favorite list
+
+* Require Authorization: true
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: api/favorites/:restaurantId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "message": "Successfully removed restaurant",
+          "status_code": 200
+        }
+       ```
+* Error Response: Restaurant does not exist
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+  ```json
+    {
+      "message": "Restaurant could not be found",
+      "status_code": 404,
+    }
+  ```
