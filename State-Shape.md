@@ -1,15 +1,19 @@
-`const rootReducer = combineReducers({
+
+
+ const rootReducer = combineReducers({
   session,
   reservations,
   reviews,
   restaurants,
   favorites
-});`
+})
 
-`state = {
+ state = {
  session: { user: null },
  reservations: {},
  reviews: {},
  restaurants: {},
  favorites:  {},
- }`
+ }
+
+
