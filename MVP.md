@@ -26,13 +26,13 @@ USER CAN:
 - READ (View a list of their favorites)
 - DELETE (remove a restaurant from their favorites)
 
-## Feature 4: Payments (CRD)
+## Feature 4: Restaurants (CRD)
 
 USER CAN:
 
-- CREATE a payment method (add credit card to file)
-- READ (view all payment methods)
-- DELETE payment method
+- CREATE a demo restaurant (no reservations allowed)
+- Read (GET) a list of restaurants and a restaurant details by id
+- DELETE demo restaurant
 
 ## BONUS Features:
 - Explore by City
