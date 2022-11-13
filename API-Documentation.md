@@ -400,6 +400,109 @@ Returns all restaurants specified by location id
       ],
     }
     ```
+## Create a demo restaurant
+
+Creates and returns a new instance of a restaurant (simple form) 
+
+* Require Authentication: true
+* Require Authorization: false
+
+* Request
+  * Method: POST
+  * URL: /api/restaurants
+  * Body:
+    ```json
+    {
+      "id": 1,
+      "name": "Besame",
+      "type": "Latin American",
+      "price_range": "$$",
+      "about": "Besame serves up tapas from all of latin america",
+      "phone_num": "123-456-7891",
+      "website_url": "https://besame-nola.com/",
+      "address_line": "",
+      "city": "New Orleans",
+      "state": "LA",
+      "timezone": "",
+      "preview_img_url": "",
+    }
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "name": "Besame",
+      "url_slug": "besame-new-orleans",
+      "type": "Latin American",
+      "price_range": "$$",
+      "about": "Besame serves up tapas from all of Latin America",
+      "phone_num": "123-456-7891",
+      "website_url": "https://besame-nola.com/",
+      "address_line": "",
+      "city": "New Orleans",
+      "state": "LA",
+      "timezone": "",
+      "preview_image_url": "image.jpg"
+    }
+  ```
+* Error Response: Body Validation error
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+  ```json
+    {
+      "message": "Validation Error",
+      "status_code": 400,
+      "errors": {
+        "name": "Name is required",
+        "type":"Choose a type",
+        "city": "Choose a city",
+      }
+    }
+
+
+
+## Delete a Restaurant  
+Deletes demo restaurant from database
+
+* Require Authorization: false
+* Require Authentication: true
+* Request
+  * Method: DELETE
+  * URL: api/restaurants/:restaurantId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json      
+        {
+          "message": "Successfully removed restaurant",
+          "status_code": 200
+        }
+       ```
+* Error Response: Restaurant does not exist
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  
+  * Body:
+  ```json
+    {
+      "message": "Restaurant could not be found",
+      "status_code": 404,
+    }
+  ```
 
 # Reservations
 
