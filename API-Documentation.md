@@ -895,7 +895,7 @@ User can favorite a restaurant and it will be added to their favorite list
       ```
 
 
-# Remove (DELETE/PUT) restaurant from Favorites 
+## Remove (DELETE/PUT) restaurant from Favorites 
 Removes a restaurant from a User's favorite list
 
 * Require Authorization: true
