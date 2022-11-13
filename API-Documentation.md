@@ -469,7 +469,7 @@ Creates and returns a new instance of a restaurant (simple form)
 
 
 
-## Delete a Restaurant  
+## Delete a Demo Restaurant  
 Deletes demo restaurant from database
 
 * Require Authorization: false
