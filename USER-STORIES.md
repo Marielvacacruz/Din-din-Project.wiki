@@ -120,18 +120,25 @@ As a _**logged-in user**_ I want to be able to remove a restaurant from my favor
 When I navigate to my _favorites page_  or am on the restaurant details page I should be able to click the 'save' button again and once again the color will change to indicate the restaurant is no longer in my favorites. It should no longer show up under my favorites tab. 
 ***
 
-# Payment Methods
+# Restaurants
 
-### Add a Payment Method to User Profile 
-As a **_logged_in user_** I want to be able to store a credit card on file that can be used by the restaurant to pay for my dining experience or for any 'no show' fees that the reservation may have. 
-
-**Acceptance Criteria**
-
-When I navigate to my user profile I should see a '_Payment Method tab'_ that will have an _'add credit card' button_. When clicked, a modal should pop up with form fields for my credit card information (card number, expiration date, cvv), a 'I am not a robot' verification and a 'save credit card' button. Upon clicking the save button my credit card details should be saved and hashed to keep my information secure.
-
-### View and Delete Payment Method 
-As a _**logged-in user**_ I want to be able to easily view all of my payment methods in order to delete if I choose to no longer use a particular credit card.
+### See a listing of restaurants by city 
+As a **_website user_** I want to be able to easily explore restaurants by city
 
 **Acceptance Criteria**
 
-When I navigate to my user profile and click the payment method tab, all of my payments should be listed with only the last 4 digits of the credit card visible, and a _'remove payment'_ button. Upon clicking 'remove' the credit card should no longer appear on my payment methods tab. 
+When I navigate to the splash page I should see a list of cities I can choose from, upon clicking a city I should be navigated to that cities restaurant listings. 
+
+### View Restaurant Details 
+As a _**website user**_ I want to easily view the details of a restaurant both on a restaurant card and a details page. 
+
+**Acceptance Criteria**
+
+When I am on the restaurant listings page each restaurant card should have minimum information about the restaurant (name, type of food, avg cost and avg star rating)  I want to be able to click on a restaurant card and be navigated to the details page of that restaurant where I can read more about the restaurant, see opening and closing times, website link, address, phone number etc.
+
+### Add and Delete a Restaurant
+As a _**logged_in user**_ I am able to add and delete a restaurant. 
+
+**Acceptance Criteria**
+As part of my navigation bar I should see a link or button to 'add' a restaurant, this pulls up the form for adding a new restaurant. 
+When I am in my user profile I should see a tab for 'my restaurants' where I can view the restaurants I created with a button option to delete them. 
