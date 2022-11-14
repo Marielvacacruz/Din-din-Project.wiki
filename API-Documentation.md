@@ -400,9 +400,9 @@ Returns all restaurants specified by location id
       ],
     }
     ```
-## Create a demo restaurant
+## Create a restaurant
 
-Creates and returns a new instance of a restaurant (simple form) 
+Creates and returns a new instance of a restaurant
 
 * Require Authentication: true
 * Require Authorization: false
@@ -469,8 +469,8 @@ Creates and returns a new instance of a restaurant (simple form)
 
 
 
-## Delete a Demo Restaurant  
-Deletes demo restaurant from database
+## Delete a Restaurant  
+Deletes restaurant from database
 
 * Require Authorization: false
 * Require Authentication: true
