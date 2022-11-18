@@ -143,7 +143,7 @@ As a _**logged_in user**_ I am able to add and delete a restaurant.
 As part of my navigation bar I should see a link or button to 'add' a restaurant, this pulls up the form for adding a new restaurant. 
 When I am in my user profile I should see a tab for 'my restaurants' where I can view the restaurants I created with a button option to delete them. 
 
-#Future Features:
+# Future Features:
 
 # Payment Methods
 
