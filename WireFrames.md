@@ -1,1 +1,1 @@
-The mock site /wireframes were created using the design tools in [Figma](https://www.figma.com/file/uVvmfRSIXAJe0BGdU92RD4/Din-Din-App?node-id=28%3A12&t=oqfLkI6IDA43JfPP-1). These wireframes are a work in progress.
+The mock site /wireframes were created using the design tools in [Figma](https://www.figma.com/), checkout the [wireframes here](https://www.figma.com/file/uVvmfRSIXAJe0BGdU92RD4/Din-Din-App?node-id=28%3A12&t=oqfLkI6IDA43JfPP-1). (wireframes are a work in progress.)
